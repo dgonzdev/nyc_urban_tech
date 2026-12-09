@@ -338,6 +338,11 @@ body {
   font-size: 1.45rem;
   letter-spacing: -0.005em;
 }
+.card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+.card h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
 /* Descriptions come from the CSV and can be any length: show at most three lines. */
 .card p {
   margin: 0;
