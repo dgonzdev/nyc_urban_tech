@@ -1,0 +1,10 @@
+<header class="masthead">
+  <a class="wordmark" href="<%= root_path %>">
+    <span class="bullet bullet--ink">N</span>
+    <span>NYC Urban Tech</span>
+  </a>
+  <nav class="masthead__nav" aria-label="Primary">
+    <%= link_to "Projects", projects_path, aria: { current: current_page?(projects_path) ? "page" : nil } %>
+    <%= link_to "Submit a project", "https://github.com/dgonzdev/nyc_urban_tech", class: "masthead__cta", target: "_blank", rel: "noopener" %>
+  </nav>
+</header>
